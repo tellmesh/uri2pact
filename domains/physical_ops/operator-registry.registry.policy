@@ -1,0 +1,31 @@
+DOCUMENT URI2PACT_PHYSICAL_OPS_OPERATORS
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 registry rules for tellmesh/uri2pact physical_ops operator registry"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE OPERATOR_CARDS
+  KIND = "poa-process"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "cards"
+  ROOTS = ["domains/physical_ops/operator_registry.yaml"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION OPERATOR_CARDS_V1
+  SCHEMA = "wellmanifest.poa/registry/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "domains/physical_ops/generated/operator-cards.projection.json"
+  ALSO_EMIT = ["toon@1"]
+  SORT_BY = ["id"]
+END
+
+RULE REG-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE
+
+RULE REG-OP-001 TYPE REQUIRED
+WHEN ENTRY.ID != ""
+DO INCLUDE TARGET = OPERATOR_CARDS_V1

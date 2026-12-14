@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:6d1a272a615b0a474984fd18a4b035dfff35bd5cd3cb95f672d5ea1b33c2651f",
+  "entryCount": 2,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:8844112bd066542f68c423d3feac49454acfd82ee2780911b9d6499d87d75b63",
+      "format": "toon@1",
+      "path": "domains/physical_ops/generated/operator-cards.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "OPERATOR_CARDS_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:8e2e649d95810366265bc0de80656bb496b62bdd917a6de95f09e7e250349a27",
+  "source": "domains/physical_ops/operator-registry.registry.policy",
+  "specSha256": "sha256:aba0db8547cfce915dfc026e3c09c7084fe0567f12a246385fed15dfbb654630",
+  "target": "domains/physical_ops/generated/operator-cards.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.poa/registry/v1"
+}

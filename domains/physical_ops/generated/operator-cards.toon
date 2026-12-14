@@ -1,0 +1,4 @@
+# wellmanifest.registry/toon@1 projection=OPERATOR_CARDS_V1 schema=wellmanifest.poa/registry/v1
+entries[2]{id,uri,source_kind,effects}:
+  device,poa-process://device,poa-process,read
+  robot,poa-process://robot,poa-process,read
