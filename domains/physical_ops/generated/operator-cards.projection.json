@@ -1,0 +1,38 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:791aa45414c17eca86b0b90aeb15b0f074bb1459bb65c2a3194906825252be86",
+      "effects": [
+        "read"
+      ],
+      "id": "device",
+      "scheme": "device",
+      "source_id": "OPERATOR_CARDS",
+      "source_kind": "poa-process",
+      "source_path": "domains/physical_ops/operator_registry.yaml",
+      "uri": "poa-process://device"
+    },
+    {
+      "content_sha256": "sha256:791aa45414c17eca86b0b90aeb15b0f074bb1459bb65c2a3194906825252be86",
+      "effects": [
+        "read"
+      ],
+      "id": "robot",
+      "scheme": "robot",
+      "source_id": "OPERATOR_CARDS",
+      "source_kind": "poa-process",
+      "source_path": "domains/physical_ops/operator_registry.yaml",
+      "uri": "poa-process://robot"
+    }
+  ],
+  "entry_count": 2,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "OPERATOR_CARDS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "domains/physical_ops/operator-registry.registry.policy",
+  "spec_sha256": "sha256:aba0db8547cfce915dfc026e3c09c7084fe0567f12a246385fed15dfbb654630",
+  "target_schema": "wellmanifest.poa/registry/v1",
+  "ttl": null
+}
